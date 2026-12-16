@@ -2,6 +2,10 @@
 
 All notable changes to this project are documented in this file.
 
+## 0.1.6 - 2026-12-16
+
+- Fix favicon fetching for youtu.be short links.
+
 ## 0.1.5 - 2026-08-14
 
 - Show website icons by default, with an option to display the page title and website name instead.
